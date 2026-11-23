@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- 卓球得点板のアイコンの元（仮）。めくりカード2枚の間にラケットと球。puppeteer で #ic を 1024px で撮る -->
+<style>
+@font-face{font-family:Board;src:url(../fonts/bebas-neue.woff2)}
+body{margin:0}
+#ic{width:1024px;height:1024px;position:relative;overflow:hidden;background:#0d4f4a}
+.num{font-family:Board;line-height:1}
+.card{position:absolute;border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+svg.b{position:absolute}
+</style></head><body>
+<div id="ic">
+  <div class="card" style="left:70px;top:230px;width:380px;height:564px"><span class="num" style="font-size:500px;color:#0d4f4a;padding-top:40px">1</span></div>
+  <div class="card" style="left:574px;top:230px;width:380px;height:564px"><span class="num" style="font-size:500px;color:#0d4f4a;padding-top:40px">1</span></div>
+  <div style="position:absolute;left:0;right:0;top:507px;height:10px;background:#0d4f4a"></div>
+  <svg class="b" viewBox="0 0 100 100" style="left:342px;top:342px;width:340px;height:340px;filter:drop-shadow(0 6px 10px #0004)">
+    <g transform="rotate(35 50 50)">
+      <rect x="44" y="62" width="12" height="32" rx="4" fill="#d9a066" stroke="#0d4f4a" stroke-width="3"/>
+      <ellipse cx="50" cy="38" rx="27" ry="30" fill="#e0322b" stroke="#0d4f4a" stroke-width="3"/>
+    </g>
+    <circle cx="76" cy="30" r="11" fill="#fff" stroke="#0d4f4a" stroke-width="3"/>
+  </svg>
+</div>
+</body></html>
